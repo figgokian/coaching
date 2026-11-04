@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>1:1 Online Fitness Coaching | Kian Karimi</title>
-    <meta name="description" content="Vom Frust zur Bestform – ohne Hungern und ohne Bullshit. 1:1 Online Fitness Coaching für Muskelaufbau und Fettabbau.">
+    <title>1:1 Fitness Coaching & Personal Training | Kian Karimi</title>
+    <meta name="description" content="Vom Frust zur Bestform – ohne Hungern und ohne Bullshit. 1:1 Online Fitness Coaching & Personal Training für echten Muskelaufbau und Fettabbau.">
 
     <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS (CDN) -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -21,20 +21,8 @@
                         sans: ['Inter', 'sans-serif'],
                     },
                     colors: {
-                        dark: '#0D0D0D',
-                        card: '#1A1A1A',
-                        bordercolor: '#2A2A2A',
-                        accent: '#FF5722',
-                        accentHover: '#E64A19'
-                    },
-                    animation: {
-                        'glow-pulse': 'glow-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                    },
-                    keyframes: {
-                        'glow-pulse': {
-                            '0%, 100%': { opacity: 1, boxShadow: '0 0 15px rgba(255, 87, 34, 0.4)' },
-                            '50%': { opacity: .9, boxShadow: '0 0 25px rgba(255, 87, 34, 0.7)' },
-                        }
+                        dark: '#0A0A0A',
+                        card: '#111111'
                     }
                 }
             }
@@ -42,263 +30,467 @@
     </script>
     <style>
         body {
-            background-color: #0D0D0D;
-            color: #ffffff;
+            background-color: #0A0A0A;
+            color: #FFFFFF;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
         }
-        /* Custom Scrollbar for dark theme */
         ::-webkit-scrollbar {
-            width: 8px;
+            width: 6px;
         }
-
         ::-webkit-scrollbar-track {
-            background: #0D0D0D;
+            background: #0A0A0A;
         }
-
         ::-webkit-scrollbar-thumb {
-            background: #2A2A2A;
-            border-radius: 4px;
+            background: #333333;
+            border-radius: 3px;
         }
-
-            ::-webkit-scrollbar-thumb:hover {
-                background: #FF5722;
-            }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555555;
+        }
+        /* Versteckt den Standard-Pfeil beim <details>-Tag */
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
     </style>
 </head>
-<body class="bg-dark text-gray-200 antialiased selection:bg-accent selection:text-white">
+<body class="bg-dark text-slate-300 antialiased selection:bg-white selection:text-black pb-24 sm:pb-0">
 
     <!-- Main Container -->
-    <main class="max-w-3xl mx-auto px-5 sm:px-6 w-full">
+    <main class="max-w-4xl mx-auto px-5 sm:px-6 w-full relative">
 
         <!-- 1. HERO SECTION -->
-        <section class="min-h-[85vh] flex flex-col justify-center pt-20 pb-16">
-            <div class="inline-block mb-4">
-                <span class="text-accent font-bold text-xs sm:text-sm tracking-[0.2em] uppercase bg-accent/10 px-3 py-1.5 rounded-full border border-accent/20">
-                    Limitierte Plätze • 1:1 Online Coaching
+        <section class="min-h-[80vh] flex flex-col justify-center pt-24 pb-16">
+            <div class="inline-block mb-6">
+                <span class="inline-flex items-center gap-2 text-white font-bold text-xs sm:text-sm bg-white/5 px-4 py-2 rounded-full border border-white/10 shadow-sm">
+                    🔥 Aktuell noch 2 von 5 Plätzen frei für diesen Monat
                 </span>
             </div>
 
             <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight tracking-tight text-white mb-6">
-                Vom Frust zur Bestform – <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent to-orange-400">ohne Hungern</span> und ohne Bullshit.
+                Vom Frust zur Bestform – <br class="hidden sm:block"/>ohne Hungern und <span class="text-slate-500">ohne Bullshit.</span>
             </h1>
 
-            <p class="text-gray-400 text-base sm:text-lg mb-10 leading-relaxed max-w-2xl">
-                Ich helfe dir dabei, sichtbare Muskelmasse aufzubauen und Körperfett zu verbrennen. Mit massgeschneiderten Plänen, alltagstauglicher Ernährung und wöchentlichen Check-ins, die dich wirklich disziplinieren.
+            <p class="text-slate-400 text-base sm:text-lg mb-10 leading-relaxed max-w-2xl">
+                Ich helfe dir dabei, sichtbare Muskelmasse aufzubauen und Körperfett zu verbrennen. Mit massgeschneiderten Plänen, alltagstauglicher Ernährung und messbarem Fortschritt.
             </p>
 
             <div class="flex flex-col items-start w-full">
-                <a href="#apply" class="w-full sm:w-auto bg-accent hover:bg-accentHover text-white font-bold py-4 px-8 rounded-lg text-center transition-all duration-300 transform hover:scale-[1.02] active:scale-95 animate-glow-pulse text-lg shadow-lg">
-                    Jetzt für 1:1 Coaching bewerben
+                <!-- Premium White Button -->
+                <a href="#apply" class="w-full sm:w-auto bg-white hover:bg-gray-200 text-black font-bold py-4 px-8 rounded-lg text-center transition-all duration-300 text-lg">
+                    Jetzt bewerben
                 </a>
 
                 <!-- Social Proof Leiste -->
-                <div class="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-gray-500 font-medium">
-                    <span class="flex items-center gap-1">
-                        <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-slate-500 font-medium">
+                    <span class="flex items-center gap-2">
+                        <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
                         100% Individuell
                     </span>
-                    <span class="flex items-center gap-1">
-                        <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                        Kein 08/15-PDF-Plan
+                    <span class="flex items-center gap-2">
+                        <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                        Kein 08/15-Plan
                     </span>
-                    <span class="flex items-center gap-1">
-                        <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                        WhatsApp-Direktsupport
+                    <span class="flex items-center gap-2">
+                        <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                        Direkter Support
                     </span>
                 </div>
             </div>
         </section>
 
-        <!-- 2. DER TRANSFORMATION-BEWEIS (MIT DEINEN BILDERN) -->
-        <section class="py-16 border-t border-bordercolor/50">
-            <h2 class="text-3xl font-bold text-white mb-8">Ergebnisse sprechen lauter als Versprechen</h2>
+        <!-- 2. TRANSFORMATION-BEWEIS -->
+        <section class="py-16 border-t border-white/10">
+            <h2 class="text-3xl font-bold text-white mb-8">Ergebnisse sprechen für sich</h2>
 
-            <div class="grid grid-cols-2 gap-4 mb-8">
+            <div class="grid grid-cols-2 gap-4 md:gap-6 mb-8">
                 <!-- VORHER Bild -->
-                <div class="aspect-[3/4] bg-card border border-bordercolor rounded-xl flex items-end justify-start p-4 relative overflow-hidden group">
-                    <!-- Echtes Vorher-Bild aus dem Repo -->
-                    <img src="img/vorher.jpeg" alt="Vorher" class="absolute inset-0 w-full h-full object-cover z-0">
-                    <div class="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/10 to-transparent z-10"></div>
-                    <span class="relative z-20 font-bold text-gray-300 tracking-wider text-sm drop-shadow-md">VORHER</span>
+                <div class="aspect-[3/4] bg-card border border-white/10 hover:border-white/20 transition-all duration-300 rounded-xl flex items-end justify-start p-4 relative overflow-hidden">
+                    <img src="img/vorher.jpeg" alt="Vorher" class="absolute inset-0 w-full h-full object-cover z-0 grayscale-[20%]">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/20 to-transparent z-10"></div>
+                    <span class="relative z-20 font-bold text-slate-400 tracking-widest text-xs uppercase bg-black/70 px-3 py-1 rounded">Vorher</span>
                 </div>
                 <!-- NACHHER Bild -->
-                <div class="aspect-[3/4] bg-card border border-accent/30 rounded-xl flex items-end justify-start p-4 relative overflow-hidden group shadow-[0_0_15px_rgba(255,87,34,0.1)]">
-                    <!-- Echtes Nachher-Bild aus dem Repo -->
+                <div class="aspect-[3/4] bg-card border border-white/10 hover:border-white/20 transition-all duration-300 rounded-xl flex items-end justify-start p-4 relative overflow-hidden">
                     <img src="img/nachher.jpeg" alt="Nachher" class="absolute inset-0 w-full h-full object-cover z-0">
-                    <div class="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/10 to-transparent z-10"></div>
-                    <span class="relative z-20 font-bold text-accent tracking-wider text-sm drop-shadow-md">NACHHER</span>
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/20 to-transparent z-10"></div>
+                    <span class="relative z-20 font-bold text-white tracking-widest text-xs uppercase bg-black/70 px-3 py-1 rounded border border-white/10">Nachher</span>
                 </div>
             </div>
 
-            <!-- Fakten Kasten -->
-            <div class="bg-card border border-bordercolor p-6 rounded-xl space-y-4">
-                <div class="flex items-start gap-3">
-                    <svg class="w-6 h-6 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                    <p class="text-gray-300 leading-relaxed"><strong class="text-white font-semibold">Echte Recomposition:</strong> Fettabbau an Problemzonen bei gleichzeitigem Kraftzuwachs.</p>
+            <div class="bg-card border border-white/10 hover:border-white/20 transition-all duration-300 p-6 md:p-8 rounded-xl space-y-4">
+                <div class="flex items-start gap-4">
+                    <svg class="w-6 h-6 text-white shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <p class="text-slate-400 leading-relaxed"><strong class="text-white font-semibold">Echte Recomposition:</strong> Gezielter Fettabbau bei gleichzeitigem Kraft- und Muskelzuwachs.</p>
                 </div>
-                <div class="flex items-start gap-3">
-                    <svg class="w-6 h-6 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                    <p class="text-gray-300 leading-relaxed"><strong class="text-white font-semibold">Alltagstauglich:</strong> Keine strikten Diäten aus trockenem Reis und Huhn, sondern High-Protein-Rezepte für den echten Alltag.</p>
+                <div class="flex items-start gap-4">
+                    <svg class="w-6 h-6 text-white shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <p class="text-slate-400 leading-relaxed"><strong class="text-white font-semibold">Alltagstauglich:</strong> Keine Crash-Diäten. Strukturierte High-Protein-Ernährung, die in deinen Alltag passt.</p>
                 </div>
             </div>
         </section>
 
-        <!-- 3. DIE 3 PFEILER DES COACHINGS -->
-        <section class="py-16 border-t border-bordercolor/50">
+        <!-- 3. DIE 3 PFEILER -->
+        <section class="py-16 border-t border-white/10">
             <h2 class="text-3xl font-bold text-white mb-8">Dein System zum Erfolg</h2>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <!-- Pfeiler 1 -->
-                <div class="bg-card border border-bordercolor p-6 rounded-xl flex flex-col items-start hover:border-accent/50 transition-colors">
-                    <div class="bg-dark p-3 rounded-lg border border-bordercolor mb-4">
-                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                <div class="bg-card border border-white/10 hover:border-white/20 transition-all duration-300 p-6 rounded-xl flex flex-col items-start">
+                    <div class="bg-white/5 p-3 rounded-lg border border-white/10 mb-5">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Progressives Training</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">Exakt abgestimmt auf deine Schwachstellen, deine Regeneration und dein Gym-Equipment.</p>
+                    <h3 class="text-lg font-bold text-white mb-2">Progressives Training</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Exakt abgestimmt auf deine Anatomie, Regeneration und dein Equipment.</p>
                 </div>
 
                 <!-- Pfeiler 2 -->
-                <div class="bg-card border border-bordercolor p-6 rounded-xl flex flex-col items-start hover:border-accent/50 transition-colors">
-                    <div class="bg-dark p-3 rounded-lg border border-bordercolor mb-4">
-                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                <div class="bg-card border border-white/10 hover:border-white/20 transition-all duration-300 p-6 rounded-xl flex flex-col items-start">
+                    <div class="bg-white/5 p-3 rounded-lg border border-white/10 mb-5">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Ernährung mit Volumen</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">Makro-Ziele und simple Rezepte (inkl. Airfryer- & Protein-Hacks), bei denen du satt bleibst.</p>
+                    <h3 class="text-lg font-bold text-white mb-2">Ernährung ohne Verzicht</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Klare Makro-Ziele und simple Rezepte, bei denen du wirklich satt wirst.</p>
                 </div>
 
                 <!-- Pfeiler 3 -->
-                <div class="bg-card border border-bordercolor p-6 rounded-xl flex flex-col items-start hover:border-accent/50 transition-colors">
-                    <div class="bg-dark p-3 rounded-lg border border-bordercolor mb-4">
-                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                <div class="bg-card border border-white/10 hover:border-white/20 transition-all duration-300 p-6 rounded-xl flex flex-col items-start">
+                    <div class="bg-white/5 p-3 rounded-lg border border-white/10 mb-5">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Accountability & Formchecks</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">Wöchentlicher fester Check-in (Gewicht, Umfänge, Fotos) + WhatsApp-Formchecks.</p>
+                    <h3 class="text-lg font-bold text-white mb-2">Formchecks & Support</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Wöchentliche Analysen deiner Fortschritte und direkter Kontakt bei Fragen.</p>
                 </div>
             </div>
         </section>
 
-        <!-- 4. ÜBER MICH -->
-        <section class="py-16 border-t border-bordercolor/50">
-            <h2 class="text-3xl font-bold text-white mb-6">Ich kenne beide Seiten</h2>
-            <div class="bg-card border border-bordercolor p-6 md:p-8 rounded-xl">
-                <p class="text-gray-300 leading-relaxed text-lg">
-                    Ich wurde nicht mit Top-Genetik geboren. Ich kenne das Gefühl, sich im Sommer am Strand unwohl zu fühlen und jahrelang im Gym zu trainieren, ohne dass man es im T-Shirt sieht. Erst als ich Training und Ernährung wissenschaftlich und alltagstauglich strukturiert habe, kam der Durchbruch. Genau dieses System gebe ich dir 1:1 weiter.
-                </p>
+        <!-- 4. ÜBER MICH (Split-Layout Origin Story) -->
+        <section class="py-16 border-t border-white/10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
+                <!-- Bild & Badge -->
+                <div class="relative w-full max-w-sm mx-auto md:max-w-none">
+                    <div class="aspect-[4/5] sm:aspect-square md:aspect-[4/5] rounded-xl overflow-hidden border border-white/10 bg-card relative">
+                        <img src="img/anfang.jpeg" alt="Kian Karimi - Vor der Progression" class="absolute inset-0 w-full h-full object-cover">
+                        <div class="absolute bottom-4 left-4 bg-black/90 backdrop-blur border border-white/10 px-3 py-1.5 rounded shadow-lg z-10">
+                            <span class="text-xs font-bold text-white uppercase tracking-widest">Tag 1 / Vor der Progression</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Text -->
+                <div class="space-y-6">
+                    <h2 class="text-3xl font-bold text-white">Vom Frust zur Progression</h2>
+                    <div class="space-y-4 text-slate-400 leading-relaxed text-lg">
+                        <p>
+                            Ich wurde nicht mit Top-Genetik geboren. Ich weiss genau, wie frustrierend es ist, stark übergewichtig zu sein und trotz hartem Training wochenlang keine Veränderung im Spiegel zu sehen.
+                        </p>
+                        <p>
+                            Erst als ich aufgehört habe zu raten und anfing, mein Training und meine Ernährung kompromisslos und datenbasiert zu steuern, kam der echte Durchbruch.
+                        </p>
+                        <p>
+                            Genau dieses strikte, bewährte System – das bei mir und meinen Klienten verlässliche Resultate produziert – gebe ich dir in diesem Coaching 1:1 weiter. Ohne Umwege und ohne Ausreden.
+                        </p>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- 5. PREIS & TRANSFORMATION-PAKET -->
-        <section class="py-16 border-t border-bordercolor/50">
-            <div class="bg-card border-2 border-accent rounded-2xl p-6 md:p-10 relative overflow-hidden shadow-[0_0_30px_rgba(255,87,34,0.1)]">
-                <!-- Subtle background glow -->
-                <div class="absolute top-0 right-0 -mr-16 -mt-16 w-32 h-32 rounded-full bg-accent/20 blur-3xl"></div>
+        <!-- 5. FÜR WEN DAS IST - UND FÜR WEN NICHT -->
+        <section class="py-16 border-t border-white/10">
+            <h2 class="text-3xl font-bold text-white mb-8">Für wen das ist – und für wen NICHT</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Für wen (Fokus) -->
+                <div class="bg-card border border-white/10 hover:border-white/20 transition-all duration-300 rounded-xl p-6 md:p-8 space-y-5">
+                    <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Fokus & Disziplin
+                    </h3>
+                    <div class="flex items-start gap-3">
+                        <svg class="w-5 h-5 text-white shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span class="text-slate-400 text-sm md:text-base leading-snug">Du trainierst bereits, bist aber im Spiegel oder auf der Waage stagniert.</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <svg class="w-5 h-5 text-white shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span class="text-slate-400 text-sm md:text-base leading-snug">Du willst ein streng datenbasiertes System statt endloser Bro-Science.</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <svg class="w-5 h-5 text-white shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span class="text-slate-400 text-sm md:text-base leading-snug">Du bist bereit, 8 Wochen lang Training & Makros diszipliniert zu tracken.</span>
+                    </div>
+                </div>
 
-                <div class="relative z-10">
-                    <span class="bg-accent text-white text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-full mb-4 inline-block">Das Komplettpaket</span>
-                    <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-2">8-Wochen Kickstart Coaching</h2>
-                    <p class="text-xl text-gray-300 mb-8 font-medium">CHF 180.– / Monat <span class="text-sm text-gray-500 font-normal">(oder CHF 340.– Einmalzahlung)</span></p>
+                <!-- Für wen NICHT (Ausschluss) -->
+                <div class="bg-card border border-white/10 hover:border-white/20 transition-all duration-300 rounded-xl p-6 md:p-8 space-y-5">
+                    <h3 class="text-xl font-bold text-slate-500 mb-2 flex items-center gap-2">
+                        <svg class="w-6 h-6 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                        Falsche Erwartungen
+                    </h3>
+                    <div class="flex items-start gap-3">
+                        <svg class="w-5 h-5 text-slate-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                        <span class="text-slate-500 text-sm md:text-base leading-snug">Die Suche nach magischen Pillen, Abkürzungen oder Crash-Diäten.</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <svg class="w-5 h-5 text-slate-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                        <span class="text-slate-500 text-sm md:text-base leading-snug">Ausreden, warum man am Wochenende zwingend 3000 kcal trinken muss.</span>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <svg class="w-5 h-5 text-slate-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                        <span class="text-slate-500 text-sm md:text-base leading-snug">Die Erwartung, dass der Trainingsplan die Gewichte von alleine hebt.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                    <ul class="space-y-4 mb-10">
+        <!-- 6. PREISE & PAKETE -->
+        <section class="py-16 border-t border-white/10">
+            <h2 class="text-3xl font-bold text-white mb-8">Wähle deine Zusammenarbeit</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Paket 1: Online Coaching (Pilot-Aktion) -->
+                <div class="bg-card border border-white/30 hover:border-white/50 transition-all duration-300 rounded-2xl p-8 flex flex-col relative overflow-hidden">
+                    <div class="mb-6 border-b border-white/10 pb-6">
+                        <div class="bg-white text-black text-xs font-bold tracking-widest uppercase py-2 px-3 rounded mb-4 inline-block">
+                            Pilot-Aktion: CHF 190.– für 8 Wochen
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2">8-Wochen Kickstart</h3>
+                        <p class="text-sm text-slate-400 font-medium leading-relaxed">
+                            (Streng limitiert auf 3 Plätze – im Gegenzug für ehrliches Feedback & Testimonial)
+                        </p>
+                    </div>
+
+                    <ul class="space-y-4 mb-8 flex-grow">
                         <li class="flex items-start gap-3">
-                            <svg class="w-6 h-6 text-accent shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                            <span class="text-gray-300">Vollständige Analyse deiner Ausgangslage</span>
+                            <svg class="w-5 h-5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-slate-300 text-sm">Vollständige Analyse deiner Ausgangslage</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <svg class="w-6 h-6 text-accent shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                            <span class="text-gray-300">Individueller Trainings- & Ernährungsplan</span>
+                            <svg class="w-5 h-5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-slate-300 text-sm">Individueller Trainings- & Ernährungsplan</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <svg class="w-6 h-6 text-accent shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                            <span class="text-gray-300">Wöchentlicher Video-/Voice-Check-in jeden Sonntag</span>
+                            <svg class="w-5 h-5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-slate-300 text-sm">Wöchentlicher Check-in jeden Sonntag</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <svg class="w-6 h-6 text-accent shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                            <span class="text-gray-300">Direkter WhatsApp-Support für Feedback & Fragen</span>
+                            <svg class="w-5 h-5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-slate-300 text-sm">Direkter WhatsApp-Support für Feedback</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <svg class="w-6 h-6 text-accent shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                            <span class="text-gray-300">Regelmässige Plananpassungen nach Fortschritt</span>
+                            <svg class="w-5 h-5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-slate-300 text-sm">Regelmässige Anpassungen des Plans</span>
                         </li>
                     </ul>
 
-                    <a href="#apply" class="block w-full bg-white hover:bg-gray-200 text-dark font-bold py-4 px-8 rounded-lg text-center transition-colors text-lg">
-                        Platz anfragen
+                    <a href="#apply" class="block w-full bg-white hover:bg-gray-200 text-black font-bold py-3.5 px-6 rounded-lg text-center transition-all duration-300 mt-auto">
+                        Coaching anfragen
+                    </a>
+                </div>
+
+                <!-- Paket 2: 1:1 Personal Training -->
+                <div class="bg-card border border-white/10 hover:border-white/20 transition-all duration-300 rounded-2xl p-8 flex flex-col">
+                    <div class="mb-6 border-b border-white/10 pb-6">
+                        <span class="text-slate-300 bg-white/5 border border-white/10 text-xs font-bold uppercase tracking-widest py-1.5 px-3 rounded mb-4 inline-block">Vor Ort</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">1:1 Personal Training</h3>
+                        <p class="text-xl text-white font-medium">CHF 80.– <span class="text-sm text-slate-500 font-normal">/ Stunde</span></p>
+                        <p class="text-sm text-slate-500 mt-1">Raum Zürich & Wallisellen</p>
+                    </div>
+
+                    <ul class="space-y-4 mb-8 flex-grow">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-slate-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-slate-400 text-sm">60 Min. intensives 1:1 Training im Gym</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-slate-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-slate-400 text-sm">Perfektionierung der Übungsausführung</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-slate-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-slate-400 text-sm">Mind-Muscle-Connection & Intensität</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-slate-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-slate-400 text-sm">Individuelle Tipps & Formkorrekturen sofort</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-slate-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-slate-400 text-sm">Flexibel buchbar auf Anfrage</span>
+                        </li>
+                    </ul>
+
+                    <a href="#apply" class="block w-full bg-white/5 border border-white/10 hover:bg-white/10 text-white font-bold py-3.5 px-6 rounded-lg text-center transition-all duration-300 mt-auto">
+                        Training anfragen
                     </a>
                 </div>
             </div>
-        </section>
 
-        <!-- 6. BEWERBUNGS-FORMULAR -->
-        <section id="apply" class="py-16 border-t border-bordercolor/50 scroll-mt-10">
-            <div class="mb-8">
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Bereit für deine Transformation?</h2>
-                <p class="text-gray-400 text-lg">Füll das Formular kurz aus (dauert 60 Sekunden). Ich melde mich innerhalb von 24 Stunden per WhatsApp bei dir für ein unverbindliches Erstgespräch.</p>
+            <!-- Risiko-Umkehr Garantie -->
+            <div class="mt-8 bg-card border border-white/10 hover:border-white/20 transition-all duration-300 rounded-2xl p-6 md:p-8 flex flex-col sm:flex-row items-center sm:items-start gap-5">
+                <div class="bg-white/5 p-4 rounded-full border border-white/10 shrink-0 text-white flex items-center justify-center">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                    </svg>
+                </div>
+                <div class="text-center sm:text-left">
+                    <h3 class="text-xl font-bold text-white mb-2">100% Ergebnis-Garantie</h3>
+                    <p class="text-slate-400 text-sm md:text-base leading-relaxed">
+                        Wenn du dich 8 Wochen an die Vorgaben hältst und keine sichtbare Veränderung im Spiegel oder auf der Waage siehst, coache ich dich kostenlos weiter, bis du dein Ziel erreichst.
+                    </p>
+                </div>
             </div>
 
-            <form id="coaching-form" class="space-y-5 bg-card p-6 sm:p-8 rounded-xl border border-bordercolor">
+        </section>
 
-                <div class="space-y-1">
-                    <label for="name" class="block text-sm font-medium text-gray-300">Name (Vorname & Nachname)</label>
-                    <input type="text" id="name" name="Name" required class="w-full bg-dark border border-bordercolor rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors placeholder-gray-600" placeholder="Max Mustermann">
-                </div>
-
-                <div class="grid grid-cols-2 gap-5">
-                    <div class="space-y-1">
-                        <label for="age" class="block text-sm font-medium text-gray-300">Alter</label>
-                        <input type="number" id="age" name="Alter" required min="16" max="99" class="w-full bg-dark border border-bordercolor rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors placeholder-gray-600" placeholder="25">
+        <!-- 7. FAQ SECTION -->
+        <section class="py-16 border-t border-white/10">
+            <h2 class="text-3xl font-bold text-white mb-8">Häufige Fragen (FAQ)</h2>
+            <div class="space-y-4">
+                
+                <!-- FAQ Item 1 -->
+                <details class="bg-card border border-white/10 rounded-xl group overflow-hidden hover:border-white/20 transition-all duration-300">
+                    <summary class="flex justify-between items-center font-semibold text-slate-200 cursor-pointer p-6 hover:bg-white/5 transition-colors">
+                        Muss ich für das Coaching zwingend in ein Gym gehen?
+                        <span class="text-slate-500 transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="text-slate-400 text-sm leading-relaxed px-6 pb-6 pt-2 border-t border-white/10">
+                        Nein. Egal ob du in einem voll ausgestatteten Gym trainierst oder ein Home-Workout-Setup hast – dein Trainingsplan wird exakt auf das Equipment abgestimmt, das dir zur Verfügung steht.
                     </div>
-                    <div class="space-y-1">
-                        <label for="phone" class="block text-sm font-medium text-gray-300">Handynummer (WhatsApp)</label>
-                        <input type="tel" id="phone" name="WhatsApp" required class="w-full bg-dark border border-bordercolor rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors placeholder-gray-600" placeholder="+41 79 000 00 00">
+                </details>
+
+                <!-- FAQ Item 2 -->
+                <details class="bg-card border border-white/10 rounded-xl group overflow-hidden hover:border-white/20 transition-all duration-300">
+                    <summary class="flex justify-between items-center font-semibold text-slate-200 cursor-pointer p-6 hover:bg-white/5 transition-colors">
+                        Wo findet das 1:1 Personal Training statt?
+                        <span class="text-slate-500 transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="text-slate-400 text-sm leading-relaxed px-6 pb-6 pt-2 border-t border-white/10">
+                        Primär im Raum Wallisellen und Zürich. Wir vereinbaren die genaue Location (z.B. dein Gym oder ein neutrales Fitnesscenter) im Vorfeld individuell.
+                    </div>
+                </details>
+
+                <!-- FAQ Item 3 -->
+                <details class="bg-card border border-white/10 rounded-xl group overflow-hidden hover:border-white/20 transition-all duration-300">
+                    <summary class="flex justify-between items-center font-semibold text-slate-200 cursor-pointer p-6 hover:bg-white/5 transition-colors">
+                        Ist der Ernährungsplan auch mit einem engen Budget & wenig Zeit machbar?
+                        <span class="text-slate-500 transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="text-slate-400 text-sm leading-relaxed px-6 pb-6 pt-2 border-t border-white/10">
+                        Absolut. Du bekommst keine unnötig komplizierten oder teuren Diäten. Wir arbeiten mit simplen High-Protein-Rezepten, klaren Makro-Zielen und Alltagshacks (z.B. Ninja Creami oder Airfryer-Gerichte), die satt machen und ins Studenten- oder Arbeitsbudget passen.
+                    </div>
+                </details>
+
+                <!-- FAQ Item 4 -->
+                <details class="bg-card border border-white/10 rounded-xl group overflow-hidden hover:border-white/20 transition-all duration-300">
+                    <summary class="flex justify-between items-center font-semibold text-slate-200 cursor-pointer p-6 hover:bg-white/5 transition-colors">
+                        Wie läuft die Bezahlung ab?
+                        <span class="text-slate-500 transition-transform duration-300 group-open:rotate-180">
+                            <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <div class="text-slate-400 text-sm leading-relaxed px-6 pb-6 pt-2 border-t border-white/10">
+                        Die Pilot-Aktion für das Online Coaching (CHF 190.– für 8 Wochen) bezahlst du einfach per Banküberweisung oder TWINT. Das Personal Training wird jeweils im Voraus oder direkt nach der Einheit abgerechnet.
+                    </div>
+                </details>
+
+            </div>
+        </section>
+
+        <!-- 8. BEWERBUNGS-FORMULAR -->
+        <section id="apply" class="py-16 border-t border-white/10 scroll-mt-10">
+            <div class="mb-10">
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Bereit für den nächsten Schritt?</h2>
+                <p class="text-slate-400 text-lg">Füll das kurze Formular aus. Ich melde mich innerhalb von 24 Stunden per WhatsApp bei dir für ein Erstgespräch.</p>
+            </div>
+
+            <form id="coaching-form" class="space-y-6 bg-card p-6 md:p-10 rounded-2xl border border-white/10">
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label for="name" class="block text-sm font-medium text-slate-300">Vor- & Nachname</label>
+                        <input type="text" id="name" name="Name" required class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3.5 text-white focus:outline-none focus:border-white/30 focus:ring-1 focus:ring-white/30 transition-colors placeholder-slate-600" placeholder="Max Mustermann">
+                    </div>
+                    <div class="space-y-2">
+                        <label for="phone" class="block text-sm font-medium text-slate-300">WhatsApp Nummer</label>
+                        <input type="tel" id="phone" name="WhatsApp" required class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3.5 text-white focus:outline-none focus:border-white/30 focus:ring-1 focus:ring-white/30 transition-colors placeholder-slate-600" placeholder="+41 79 000 00 00">
                     </div>
                 </div>
 
-                <div class="space-y-1">
-                    <label for="instagram" class="block text-sm font-medium text-gray-300">Instagram-Handle <span class="text-gray-500">(optional)</span></label>
-                    <input type="text" id="instagram" name="Instagram" class="w-full bg-dark border border-bordercolor rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors placeholder-gray-600" placeholder="@deinname">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label for="age" class="block text-sm font-medium text-slate-300">Alter</label>
+                        <input type="number" id="age" name="Alter" required min="16" max="99" class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3.5 text-white focus:outline-none focus:border-white/30 focus:ring-1 focus:ring-white/30 transition-colors placeholder-slate-600" placeholder="25">
+                    </div>
+                    <div class="space-y-2">
+                        <label for="instagram" class="block text-sm font-medium text-slate-300">Instagram Handle <span class="text-slate-500 font-normal">(optional)</span></label>
+                        <input type="text" id="instagram" name="Instagram" class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3.5 text-white focus:outline-none focus:border-white/30 focus:ring-1 focus:ring-white/30 transition-colors placeholder-slate-600" placeholder="@deinname">
+                    </div>
                 </div>
 
-                <div class="space-y-1">
-                    <label for="goal" class="block text-sm font-medium text-gray-300">Aktuelles Ziel</label>
-                    <select id="goal" name="Ziel" required class="w-full bg-dark border border-bordercolor rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors appearance-none">
+                <div class="space-y-2 border-t border-white/10 pt-6">
+                    <label for="service" class="block text-sm font-medium text-slate-300">Für was interessierst du dich?</label>
+                    <select id="service" name="Dienstleistung" required class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3.5 text-white focus:outline-none focus:border-white/30 focus:ring-1 focus:ring-white/30 transition-colors appearance-none cursor-pointer">
                         <option value="" disabled selected>Bitte auswählen...</option>
-                        <option value="Fett abbauen & Sixpack">Fett abbauen & Sixpack</option>
-                        <option value="Sauber Muskeln aufbauen">Sauber Muskeln aufbauen</option>
+                        <option value="15-Minuten Audit (kostenlos)">Kostenloses 15-Min. Audit (Training & Ernährung)</option>
+                        <option value="8-Wochen Kickstart Coaching">8-Wochen Kickstart (Online Coaching)</option>
+                        <option value="1:1 Personal Training">1:1 Personal Training (Wallisellen / Zürich)</option>
+                    </select>
+                </div>
+
+                <div class="space-y-2">
+                    <label for="goal" class="block text-sm font-medium text-slate-300">Aktuelles Ziel</label>
+                    <select id="goal" name="Ziel" required class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3.5 text-white focus:outline-none focus:border-white/30 focus:ring-1 focus:ring-white/30 transition-colors appearance-none cursor-pointer">
+                        <option value="" disabled selected>Bitte auswählen...</option>
+                        <option value="Fett abbauen & definieren">Fett abbauen & definieren</option>
+                        <option value="Muskelaufbau">Sauber Muskeln aufbauen</option>
                         <option value="Skinny-Fat loswerden">Skinny-Fat loswerden</option>
                     </select>
                 </div>
 
-                <div class="space-y-1 pb-4">
-                    <label for="hurdle" class="block text-sm font-medium text-gray-300">Grösste Hürde bisher</label>
-                    <select id="hurdle" name="Groesste_Huerde" required class="w-full bg-dark border border-bordercolor rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors appearance-none">
+                <div class="space-y-2 pb-2">
+                    <label for="hurdle" class="block text-sm font-medium text-slate-300">Was hält dich aktuell am meisten zurück?</label>
+                    <select id="hurdle" name="Groesste_Huerde" required class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3.5 text-white focus:outline-none focus:border-white/30 focus:ring-1 focus:ring-white/30 transition-colors appearance-none cursor-pointer">
                         <option value="" disabled selected>Bitte auswählen...</option>
-                        <option value="Ernährung / Disziplin">Ernährung / Disziplin</option>
-                        <option value="Trainingsplan bringt nichts">Trainingsplan bringt nichts</option>
-                        <option value="Keine Konstanz">Keine Konstanz</option>
+                        <option value="Ernährung / Disziplin">Ernährung & Disziplin</option>
+                        <option value="Trainingsplan bringt nichts">Falsches Training / Stagnation</option>
+                        <option value="Keine Konstanz">Fehlende Konstanz</option>
                     </select>
                 </div>
 
-                <button type="submit" class="w-full bg-accent hover:bg-accentHover text-white font-bold py-4 px-8 rounded-lg text-center transition-colors text-lg shadow-lg">
-                    Bewerbung abschicken
-                </button>
+                <div class="pt-2">
+                    <button type="submit" class="w-full bg-white hover:bg-gray-200 text-black font-bold py-4 px-8 rounded-lg text-center transition-all duration-300 text-lg flex items-center justify-center gap-2">
+                        Kostenloses WhatsApp-Erstgespräch sichern ➔
+                    </button>
+                    <p class="text-center text-xs text-slate-500 mt-4">
+                        100% unverbindlich. Kein Verkaufsdruck. Wir prüfen im kurzen Chat, ob wir zusammenpassen.
+                    </p>
+                </div>
             </form>
         </section>
 
-        <!-- 7. FOOTER -->
-        <footer class="py-10 border-t border-bordercolor/30 flex flex-col md:flex-row items-center justify-between gap-4 mt-8">
-            <div class="text-gray-500 text-sm font-medium">
-                © <span id="year"></span> Kian Karimi Coaching • Zürich, Schweiz
+        <!-- 9. FOOTER -->
+        <footer class="py-10 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-6 mt-8">
+            <div class="text-slate-500 text-sm font-medium">
+                © <span id="year"></span> Kian Karimi • Zürich, Schweiz
             </div>
 
-            <div class="flex flex-wrap justify-center gap-4 sm:gap-6 text-sm">
-                <a href="#" class="text-gray-500 hover:text-white transition-colors">Impressum</a>
-                <a href="#" class="text-gray-500 hover:text-white transition-colors">Datenschutz</a>
-                <a href="https://instagram.com/figgokian" target="_blank" rel="noopener noreferrer" class="text-accent hover:text-white transition-colors flex items-center gap-1">
+            <div class="flex flex-wrap justify-center gap-6 text-sm">
+                <a href="#" class="text-slate-500 hover:text-white transition-colors">Impressum</a>
+                <a href="#" class="text-slate-500 hover:text-white transition-colors">Datenschutz</a>
+                <a href="https://instagram.com/figgokian" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white transition-colors flex items-center gap-1.5">
                     <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" /></svg>
                     Instagram
                 </a>
-                <a href="https://tiktok.com/@figgokian" target="_blank" rel="noopener noreferrer" class="text-accent hover:text-white transition-colors flex items-center gap-1">
+                <a href="https://tiktok.com/@figgokian" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white transition-colors flex items-center gap-1.5">
                     <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93v7.2c0 1.96-.5 3.96-1.7 5.47-1.18 1.49-2.92 2.45-4.8 2.69-1.89.24-3.87-.06-5.46-1.12-1.6-1.07-2.7-2.75-3.03-4.66-.33-1.9.03-3.9 1.11-5.5 1.09-1.59 2.75-2.65 4.67-2.99 1.91-.34 3.92-.02 5.53 1.06v4.14c-1.07-.63-2.35-.85-3.57-.61-1.2.24-2.25 1-2.9 2.01-.65 1.02-.85 2.3-.52 3.48.33 1.17 1.16 2.13 2.25 2.64 1.08.5 2.34.52 3.44.07 1.09-.44 1.96-1.3 2.38-2.38.41-1.07.45-2.29.11-3.39V.02z" /></svg>
                     TikTok
                 </a>
@@ -307,48 +499,58 @@
 
     </main>
 
+    <!-- Sticky Mobile CTA Bar -->
+    <div class="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-black/90 backdrop-blur border-t border-white/10 p-3 flex justify-between items-center">
+        <span class="text-white font-bold text-sm ml-2">8-Wochen Protokoll</span>
+        <a href="#apply" class="bg-white hover:bg-gray-200 text-black font-bold py-2.5 px-5 rounded-lg text-sm transition-colors">
+            Platz sichern
+        </a>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/41XXXXXXXXX?text=Hey%20Kian,%20ich%20habe%20eine%20Frage%20zu%20deinem%20Coaching!" 
+       target="_blank" rel="noopener noreferrer"
+       class="fixed z-50 bottom-24 sm:bottom-6 right-4 sm:right-6 bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-full shadow-[0_4px_14px_rgba(37,211,102,0.4)] p-3.5 sm:px-5 sm:py-3.5 flex items-center gap-2.5 transition-transform hover:scale-105">
+       <svg class="w-6 h-6 sm:w-5 sm:h-5" fill="currentColor" viewBox="0 0 24 24">
+           <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+       </svg>
+       <span class="hidden sm:inline font-bold">Frage via WhatsApp</span>
+    </a>
+
     <!-- JavaScript -->
     <script>
-        // Aktuelles Jahr für den Footer
         document.getElementById('year').textContent = new Date().getFullYear();
 
-        // FORMSPREE SCRIPT
         const form = document.getElementById('coaching-form');
-
         form.addEventListener('submit', function(e) {
-            e.preventDefault(); // Verhindert den Seitenwechsel
-
+            e.preventDefault(); 
             const data = new FormData(form);
             const submitBtn = form.querySelector('button[type="submit"]');
-
-            // Button-Text ändern, während gesendet wird
-            const originalBtnText = submitBtn.innerText;
+            
+            const originalBtnText = submitBtn.innerHTML;
             submitBtn.innerText = "Wird gesendet...";
             submitBtn.disabled = true;
 
             fetch('https://formspree.io/f/xoejzojd', {
                 method: 'POST',
                 body: data,
-                headers: {
-                    'Accept': 'application/json'
-                }
+                headers: { 'Accept': 'application/json' }
             }).then(response => {
                 if (response.ok) {
-                    // Tauscht das Formular gegen die Erfolgsmeldung im passenden Design aus
                     form.innerHTML = `
-                        <div class="p-8 bg-[#FF5722]/10 border border-[#FF5722] rounded-lg text-center animate-fade-in">
-                            <h3 class="text-2xl font-bold text-white mb-2">Stark! Bewerbung ist raus.</h3>
-                            <p class="text-gray-300">Ich melde mich innert 24 Stunden per WhatsApp bei dir.</p>
+                        <div class="p-8 bg-card border border-white/10 rounded-2xl text-center">
+                            <h3 class="text-2xl font-bold text-white mb-3">Stark! Deine Anfrage ist raus.</h3>
+                            <p class="text-slate-400">Ich melde mich innert 24 Stunden per WhatsApp bei dir.</p>
                         </div>
                     `;
                 } else {
                     alert('Ups! Da hat etwas nicht geklappt. Bitte versuche es noch einmal.');
-                    submitBtn.innerText = originalBtnText;
+                    submitBtn.innerHTML = originalBtnText;
                     submitBtn.disabled = false;
                 }
             }).catch(error => {
                 alert('Fehler beim Senden. Bitte prüfe deine Internetverbindung.');
-                submitBtn.innerText = originalBtnText;
+                submitBtn.innerHTML = originalBtnText;
                 submitBtn.disabled = false;
             });
         });
