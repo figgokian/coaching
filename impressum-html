@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="de-CH" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impressum | Kian Karimi</title>
+    <meta name="description" content="Impressum und rechtliche Angaben von Kian Karimi (kiankarimi.ch), Digital-Partner für Schweizer KMU im Raum Zürich.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://kiankarimi.ch/impressum.html">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: '#0A0A0A',
+                        card: '#111111',
+                        surface: '#161616'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0A0A0A;
+            color: #E2E8F0;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .bg-grid-pattern {
+            background-size: 48px 48px;
+            background-image:
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            mask-image: radial-gradient(ellipse 75% 60% at 50% 0%, #000 55%, transparent 100%);
+            -webkit-mask-image: radial-gradient(ellipse 75% 60% at 50% 0%, #000 55%, transparent 100%);
+        }
+        .hero-glow {
+            background: radial-gradient(60% 50% at 50% 0%, rgba(16, 185, 129, 0.07) 0%, rgba(56, 189, 248, 0.03) 45%, rgba(10, 10, 10, 0) 100%);
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0A0A;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2A2A2A;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #444444;
+        }
+    </style>
+</head>
+<body class="bg-dark text-slate-300 antialiased selection:bg-emerald-500/30 selection:text-white overflow-x-hidden min-h-screen flex flex-col">
+
+    <!-- Hintergrund-Ebene -->
+    <div class="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
+        <div class="absolute inset-x-0 top-0 h-[500px] hero-glow"></div>
+        <div class="absolute inset-x-0 top-0 h-[440px] bg-grid-pattern"></div>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <header class="sticky top-0 z-40 bg-dark/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-6 h-16 flex items-center justify-between gap-4">
+            <a href="index.html" class="flex items-center gap-2.5 group shrink-0">
+                <span class="w-8 h-8 rounded-lg bg-white/[0.06] border border-white/15 flex items-center justify-center group-hover:border-white/30 transition-colors">
+                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                    </svg>
+                </span>
+                <span class="text-sm sm:text-base font-semibold tracking-tight text-white">Kian Karimi</span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-400" aria-label="Rechtliche Navigation">
+                <a href="index.html" class="hover:text-white transition-colors">Startseite</a>
+                <a href="impressum.html" class="text-white" aria-current="page">Impressum</a>
+                <a href="datenschutz.html" class="hover:text-white transition-colors">Datenschutz</a>
+            </nav>
+
+            <a href="index.html#kontakt" class="inline-flex items-center gap-2 bg-white hover:bg-slate-200 text-black text-xs sm:text-sm font-semibold px-4 py-2 rounded-lg transition-colors">
+                Gratis Potenzial-Check
+            </a>
+        </div>
+    </header>
+
+    <!-- Hauptinhalt -->
+    <main class="relative z-10 max-w-4xl mx-auto px-5 sm:px-6 w-full py-14 sm:py-20 flex-grow">
+        <!-- Zurück-Link -->
+        <a href="index.html" class="inline-flex items-center gap-2 text-xs sm:text-sm text-slate-400 hover:text-white transition-colors mb-8">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+            </svg>
+            Zurück zur Startseite
+        </a>
+
+        <!-- Kopfbereich -->
+        <div class="mb-10">
+            <p class="text-xs font-semibold uppercase tracking-widest text-emerald-400 mb-3">Rechtliches</p>
+            <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-3">Impressum</h1>
+            <p class="text-sm text-slate-400">Angaben gemäss Art. 3 Abs. 1 lit. s des Schweizer Bundesgesetzes gegen den unlauteren Wettbewerb (UWG).</p>
+        </div>
+
+        <!-- Inhalts-Karten -->
+        <div class="space-y-6">
+            <!-- Verantwortliche Stelle / Kontakt -->
+            <section class="bg-card border border-white/10 rounded-2xl p-6 sm:p-8">
+                <h2 class="text-lg font-semibold text-white mb-4">Verantwortliche Stelle &amp; Kontakt</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-sm leading-relaxed">
+                    <div class="space-y-1 text-slate-300">
+                        <p class="font-semibold text-white">Kian Karimi</p>
+                        <p class="text-slate-400">Einzelunternehmen / Digital-Partner</p>
+                        <p class="pt-2">Neuwiesenstrasse 2</p>
+                        <p>8304 Wallisellen</p>
+                        <p>Schweiz</p>
+                    </div>
+                    <div class="space-y-2 text-slate-300">
+                        <div>
+                            <span class="block text-xs uppercase tracking-wider text-slate-500">E-Mail</span>
+                            <a href="mailto:kian.karimi.digital@gmail.com" class="text-white hover:text-emerald-400 transition-colors">kian.karimi.digital@gmail.com</a>
+                        </div>
+                        <div>
+                            <span class="block text-xs uppercase tracking-wider text-slate-500">Telefon / WhatsApp</span>
+                            <a href="tel:+41792082828" class="text-white hover:text-emerald-400 transition-colors">+41 79 208 28 28</a>
+                        </div>
+                        <div>
+                            <span class="block text-xs uppercase tracking-wider text-slate-500">Website</span>
+                            <a href="https://kiankarimi.ch/" class="text-white hover:text-emerald-400 transition-colors">https://kiankarimi.ch</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Vertretungsberechtigte Person -->
+            <section class="bg-card border border-white/10 rounded-2xl p-6 sm:p-8 space-y-3">
+                <h2 class="text-lg font-semibold text-white">Vertretungsberechtigte Person</h2>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Inhaber: Kian Karimi
+                </p>
+                <!-- Optional: Falls später ein Handelsregistereintrag oder eine UID besteht, hier ergänzen:
+                <p class="text-sm text-slate-400 leading-relaxed">UID: CHE-XXX.XXX.XXX</p>
+                -->
+            </section>
+
+            <!-- Haftungsausschluss -->
+            <section class="bg-card border border-white/10 rounded-2xl p-6 sm:p-8 space-y-4">
+                <h2 class="text-lg font-semibold text-white">Haftungsausschluss</h2>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Der Autor übernimmt keinerlei Gewähr hinsichtlich der inhaltlichen Richtigkeit, Genauigkeit, Aktualität, Zuverlässigkeit und Vollständigkeit der Informationen auf dieser Website.
+                </p>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Haftungsansprüche gegen den Autor wegen Schäden materieller oder immaterieller Art, welche aus dem Zugriff oder der Nutzung bzw. Nichtnutzung der veröffentlichten Informationen, durch Missbrauch der Verbindung oder durch technische Störungen entstanden sind, werden ausgeschlossen, soweit gesetzlich zulässig.
+                </p>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Alle Angebote sind unverbindlich. Der Autor behält es sich ausdrücklich vor, Teile der Seiten oder das gesamte Angebot ohne gesonderte Ankündigung zu verändern, zu ergänzen, zu löschen oder die Veröffentlichung zeitweise oder endgültig einzustellen.
+                </p>
+            </section>
+
+            <!-- Haftung für Links -->
+            <section class="bg-card border border-white/10 rounded-2xl p-6 sm:p-8 space-y-3">
+                <h2 class="text-lg font-semibold text-white">Haftung für Links</h2>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Verweise und Links auf Websites Dritter (wie z. B. LinkedIn oder WhatsApp) liegen ausserhalb unseres Verantwortungsbereichs. Es wird jegliche Verantwortung für solche Websites abgelehnt. Der Zugriff und die Nutzung solcher Websites erfolgen auf eigene Gefahr der Nutzerin oder des Nutzers.
+                </p>
+            </section>
+
+            <!-- Urheberrechte -->
+            <section class="bg-card border border-white/10 rounded-2xl p-6 sm:p-8 space-y-3">
+                <h2 class="text-lg font-semibold text-white">Urheberrechte</h2>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Die Urheber- und alle anderen Rechte an Inhalten, Texten, Grafiken, Code oder anderen Dateien auf dieser Website gehören ausschliesslich Kian Karimi oder den speziell genannten Rechtsinhabern. Für die Reproduktion jeglicher Elemente ist die vorgängige schriftliche Zustimmung einzuholen.
+                </p>
+            </section>
+
+            <!-- Datenschutz-Verweis -->
+            <section class="bg-card border border-white/10 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-base font-semibold text-white mb-1">Hinweise zum Datenschutz</h2>
+                    <p class="text-sm text-slate-400">Informationen zur Bearbeitung Ihrer Personendaten gemäss Schweizer DSG finden Sie in unserer Datenschutzerklärung.</p>
+                </div>
+                <a href="datenschutz.html" class="inline-flex items-center justify-center gap-2 bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 text-white font-medium py-2.5 px-4 rounded-lg text-sm transition-colors shrink-0">
+                    Zur Datenschutzerklärung
+                </a>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 border-t border-white/10 mt-10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-6 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div class="space-y-1.5">
+                <div class="text-sm font-semibold text-white">Kian Karimi</div>
+                <div class="text-xs sm:text-sm text-slate-500">
+                    &copy; <span id="year"></span> Kian Karimi &bull; Zürich, Schweiz
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-2.5 text-sm">
+                <a href="mailto:kian.karimi.digital@gmail.com" class="text-slate-400 hover:text-white transition-colors">
+                    kian.karimi.digital@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/kian-karimi-5a8313357" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white transition-colors inline-flex items-center gap-1.5">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                    LinkedIn
+                </a>
+                <a href="impressum.html" class="text-white font-medium">Impressum</a>
+                <a href="datenschutz.html" class="text-slate-500 hover:text-white transition-colors">Datenschutz</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
